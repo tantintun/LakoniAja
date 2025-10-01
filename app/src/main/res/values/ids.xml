@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="edit_fullname" type="id"/>
+    <item name="edit_username" type="id"/>
+    <item name="edit_email" type="id"/>
+    <item name="edit_password" type="id"/>
+    <item name="spinner_Gender" type="id"/>
+    <item name="btn_Submit" type="id"/>
+</resources>
